@@ -1,0 +1,3 @@
+An **_[Engraved Wallet](https://www.paarsawahid.com/)_** is a premium leather accessory customized with names, initials, or meaningful messages, adding a unique and personal touch. Offered by Paarsa Wahid, engraved wallets combine style, durability, and individuality—making them perfect for everyday use or thoughtful gifting.
+
+![Engraved Wallet](https://www.paarsawahid.com/cdn/shop/files/e0bb70e8-il_fullxfull.6372940424_49wr.jpg?v=1746377019&width=2400)
